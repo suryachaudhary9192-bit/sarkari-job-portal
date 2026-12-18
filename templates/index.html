@@ -20,6 +20,11 @@
         <section class="box">
             <h2 class="box-title">Result</h2>
             <ul>
+                {% for job in results %}
+                <li><a href="{{ job.apply_link }}" target="_blank">{{ job.title }}</a></li>
+                {% empty %}
+                <li>No results yet.</li>
+                {% endfor %}
                 <li><a href="#">Bihar BSEB DElEd 3rd Merit List</a></li>
                 <li><a href="#">UPSSSC Lekhpal Result 2026</a></li>
             </ul>
@@ -29,6 +34,11 @@
         <section class="box">
             <h2 class="box-title">Admit Card</h2>
             <ul>
+                {% for job in admit_cards %}
+                    <li><a href="{{ job.apply_link }}" target="_blank">{{ job.title }}</a></li>
+                {% empty %}
+                    <li>No admit cards yet.</li>
+                {% endfor %}
                 <li><a href="#">RRB NTPC CBT-II Admit Card</a></li>
                 <li><a href="#">SSC CGL Exam Date 2026</a></li>
             </ul>
@@ -38,6 +48,11 @@
         <section class="box">
             <h2 class="box-title">Top Online Form</h2>
             <ul>
+                {% for job in latest_jobs %}
+                    <li><a href="{{ job.apply_link }}" target="_blank">{{ job.title }}</a></li>
+                {% empty %}
+                    <li>No new jobs yet.</li>
+                {% endfor %}
                 <li><a href="#">India Post Office GDS Online Form</a></li>
                 <li><a href="#">SSC CHSL 10+2 Online Form</a></li>
             </ul>
